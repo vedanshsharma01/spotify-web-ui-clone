@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./assets/logo.png">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="main">
+        <div class="sidebar">
+            <div class="nav">
+                <div class="nav-option" style="opacity: 1;">
+                    <i class="fa-solid fa-house"></i>
+                    <a href="#">Home</a>
+                </div>
+
+                <div class="nav-option">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <a href="#">Search</a>
+                </div>
+
+
+            </div>
+            <div class="library">
+                <div class="options">
+                     <div class="lib-option nav-option">
+                    <img src="assets/library_icon.png" alt="">
+                    <a href="#">Your library</a>
+                    </div>
+                    <div class="icon">
+                        <i class="fa-solid fa-plus"></i>
+                        <i class="fa-solid fa-arrow-right"></i>
+
+
+                    </div>
+
+                </div>
+                <div class="lib-boxes">
+                    <div class="box">
+                        <p class="box-p1">Create your first playlist</p>
+                        <p class="box-p2">It's easy,we'll help you</p>
+                        <button class="badge">Create playlist</button>
+                    </div>
+                    <div class="box">
+                        <p class="box-p1">Let's find some podcasts to follow</p>
+                        <p class="box-p2">We'll keep you updated on new episodes</p>
+                        <button class="badge">Browse podcasts</button>
+                    </div>
+
+                </div>
+
+            </div>
+            <br><br><br><br><br><br><br><br>
+        </div>
+        <div class="main-content">
+            <div class="sticky-nav">
+                <div class="sticky-nav-icons">
+                 <img src="./assets/backward_icon.png" alt="">
+                <img src="./assets/forward_icon.png" alt="" class="hide">
+                </div>
+               
+                <div class="sticky-nav-options">
+                     <button class="badge nav-item hide">Explore Premium</button>
+                      <button class="badge nav-item dark-badge"><i class="fa-regular fa-circle-down" style="margin-right: 5px;"></i>Install App</button>
+                       <i class="fa-regular fa-user nav-item"></i>
+                </div>
+               
+            </div>
+
+
+            <h2>Recently Played</h2>
+             <div class="cards-container"> 
+                 
+                 <div class="card">
+                     <img src="data:image/webp;base64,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" class="card-img" alt="">
+                     <p class="card-title">Punjabi 101</p>
+                     <p class="card-info">Your daily updates of most played...     </p>
+                    </div>
+                    <div class="card">
+                       <img src="extra1.jpg" class="card-img" alt="">
+                       <p class="card-title">Diljit Dosanjh Mix</p>
+                       <p class="card-info">Karan Aujla,Badshah and Sharry Mann...    </p>
+                   </div>
+                    <div class="card">
+                       <img src="extra9.jpg" class="card-img" alt="">
+                       <p class="card-title">Saiyaara </p>
+                       <p class="card-info">(From"Saiyaara")-song and lyrics</p>
+                   </div>
+            </div>
+
+             <h2>Trending now near you</h2>
+             <div class="cards-container"> 
+                 <div class="card">
+                    <img src="Screenshot 2025-08-02 152550.jpg" class="card-img" alt="">
+                    <!-- <p class="card-title">Top 50 - Global</p> -->
+                    <p class="card-info">India's ultimate love playlist &hearts; cover-...</p>
+                </div>
+                <div class="card">
+                    <img src="extra3.jpg" class="card-img" alt="">
+                    <!-- <p class="card-title">-Karan Aujla</p> -->
+                    <p class="card-info">catch the hottest punjabi tracks,cover....</p>
+                </div>
+                <div class="card">
+                    <img src="extra4.jpg" class="card-img" alt="">
+                    <!-- <p class="card-title"></p> -->
+                    <p class="card-info">Pump up your adrenaline with Punjabi hits! </p>
+                </div>
+
+                 <div class="card">
+                    <img src="extra5.jpg" class="card-img" alt="">
+                    <!-- <p class="card-title">Top 50 - Global</p> -->
+                    <p class="card-info">Songs you loved the most in punjabi 101 this....</p>
+                </div>
+                 <div class="card">
+                    <img src="extra6.jpg" class="card-img" alt="">
+                    <!-- <p class="card-title">Top 50 - Global</p> -->
+                    <p class="card-info">The hottest tracks in India.Cover: Ed Sheeran...</p>
+                </div>
+                 <div class="card">
+                    <img src="extra7.jpg" class="card-img" alt="">
+                    <!-- <p class="card-title">Top 50 - Global</p> -->
+                    <p class="card-info">It's time for some real talk!   </p>
+                </div>
+            </div>
+
+           <h2>Featured Charts</h2>
+             <div class="cards-container"> 
+                 <div class="card">
+                    <img src="./assets/card5img.jpeg" class="card-img" alt="">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daily updates of most played...     </p>
+                 </div>
+                  <div class="card">
+                    <img src="./assets/card6img.jpeg" class="card-img" alt="">
+                    <p class="card-title">Top Songs - India</p>
+                    <p class="card-info">Your daily updates of most played...     </p>
+                 </div>
+                  <div class="card">
+                    <img src="https://th.bing.com/th/id/OIP.dFmzkwPP62KJyVR6YQSjywHaHa?w=208&h=208&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" class="card-img" alt="">
+                    <p class="card-title">Top Punjabi Songs </p>
+                    <p class="card-info">Playlist by Vedansh Sharma...    </p>
+                 </div>
+                </div>
+                <div class="footer">
+                    <div class="line"></div>
+                    
+                </div>
+         </div>
+        <div class="music-player">
+            <div class="album">
+                <img src="extra8.jpg" alt="">
+
+                <div class="music-info">
+                    <div class="music-title">Saiyaara </div>
+                    <div class="artist-name">(From"Saiyaara")-song and lyrics</div>
+                </div>
+
+                <div class="album-icon">
+                    <img src="homeworkaassets/album_icon1.png" class="heart" alt="">
+                    <img src="homeworkaassets/album_icon2.png" alt="">
+                </div>
+                 </div>
+             
+            <div class="player">
+                <div class="players-controls">
+                    <img src="./assets/player_icon1.png " class="player-control-icon">
+                    <img src="./assets/player_icon2.png " class="player-control-icon">
+                    <img src="./assets/player_icon3.png " class="player-control-icon" style="opacity: 1; height: 2rem;">
+                    <img src="./assets/player_icon4.png " class="player-control-icon">
+                    <img src="./assets/player_icon5.png " class="player-control-icon">
+                </div>
+                <div class="playback-bar">
+                    <div class="curr-time">00:00</div>
+                    <input type="range" min="0" max="100" class="progress-bar" step="1" value="0">
+                    <div class="tot-time">3.33</div>
+                </div>
+            </div>
+            <div class="controls">              
+                <img src="homeworkaassets/controls_icon1.png" alt="" style="height: 40px;">
+                <img src="homeworkaassets/controld_icon2.png" alt="" style="height: 40px;">
+                <img src="homeworkaassets/controls_icon3.png" alt="" style="height: 20px; opacity: 0.7;">
+                <img src="homeworkaassets/controls_icon4.png" alt="" style="height: 18px;opacity: 0.7;">
+                <img src="homeworkaassets/controls_icon5.png" alt="" style="height: 40px;">
+                <input type="range" min="0" max="100" value="80 ">
+
+            </div>
+        </div>
+
+        
+    </div>
+
+
+     
+
+</body>
+
+</html>
